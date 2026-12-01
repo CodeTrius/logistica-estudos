@@ -1,0 +1,1719 @@
+{
+  "reversa": {
+    "1º trimestre": {
+      "resumo": {
+        "massa": 122823.198,
+        "categorias": 15
+      },
+      "linhas": [
+        {
+          "nome": "Grandes eletrodomésticos",
+          "massa": 44418.709,
+          "quota": 36.16
+        },
+        {
+          "nome": "Pequenos eletrodomésticos",
+          "massa": 8518.964,
+          "quota": 6.94
+        },
+        {
+          "nome": "Informática e telecomunicações",
+          "massa": 9384.315,
+          "quota": 7.64
+        },
+        {
+          "nome": "Eletrônicos de consumo",
+          "massa": 5281.525,
+          "quota": 4.3
+        },
+        {
+          "nome": "Equipamentos de iluminação",
+          "massa": 1458.265,
+          "quota": 1.19
+        },
+        {
+          "nome": "Ferramentas elétricas",
+          "massa": 6511.674,
+          "quota": 5.3
+        },
+        {
+          "nome": "Brinquedos, lazer e esporte",
+          "massa": 1459.601,
+          "quota": 1.19
+        },
+        {
+          "nome": "Dispositivos médicos",
+          "massa": 10.997,
+          "quota": 0.01
+        },
+        {
+          "nome": "Monitoramento e controle",
+          "massa": 292.5,
+          "quota": 0.24
+        },
+        {
+          "nome": "Dispensadores automáticos",
+          "massa": 1.046,
+          "quota": 0.0
+        },
+        {
+          "nome": "Telas e monitores",
+          "massa": 11834.872,
+          "quota": 9.64
+        },
+        {
+          "nome": "Refrigeração com fluido refrigerante",
+          "massa": 32697.516,
+          "quota": 26.62
+        },
+        {
+          "nome": "Lâmpadas de descarga e fontes LED",
+          "massa": 800.206,
+          "quota": 0.65
+        },
+        {
+          "nome": "Painéis fotovoltaicos",
+          "massa": 153.008,
+          "quota": 0.12
+        },
+        {
+          "nome": "Cigarros eletrônicos",
+          "massa": 0.0,
+          "quota": 0.0
+        }
+      ]
+    },
+    "2º trimestre": {
+      "resumo": {
+        "massa": 126423.863,
+        "categorias": 15
+      },
+      "linhas": [
+        {
+          "nome": "Grandes eletrodomésticos",
+          "massa": 41500.285,
+          "quota": 32.83
+        },
+        {
+          "nome": "Pequenos eletrodomésticos",
+          "massa": 9956.679,
+          "quota": 7.88
+        },
+        {
+          "nome": "Informática e telecomunicações",
+          "massa": 10266.727,
+          "quota": 8.12
+        },
+        {
+          "nome": "Eletrônicos de consumo",
+          "massa": 5919.137,
+          "quota": 4.68
+        },
+        {
+          "nome": "Equipamentos de iluminação",
+          "massa": 1671.194,
+          "quota": 1.32
+        },
+        {
+          "nome": "Ferramentas elétricas",
+          "massa": 7358.657,
+          "quota": 5.82
+        },
+        {
+          "nome": "Brinquedos, lazer e esporte",
+          "massa": 1660.571,
+          "quota": 1.31
+        },
+        {
+          "nome": "Dispositivos médicos",
+          "massa": 11.516,
+          "quota": 0.01
+        },
+        {
+          "nome": "Monitoramento e controle",
+          "massa": 328.598,
+          "quota": 0.26
+        },
+        {
+          "nome": "Dispensadores automáticos",
+          "massa": 2.043,
+          "quota": 0.0
+        },
+        {
+          "nome": "Telas e monitores",
+          "massa": 11342.057,
+          "quota": 8.97
+        },
+        {
+          "nome": "Refrigeração com fluido refrigerante",
+          "massa": 35255.479,
+          "quota": 27.89
+        },
+        {
+          "nome": "Lâmpadas de descarga e fontes LED",
+          "massa": 829.902,
+          "quota": 0.66
+        },
+        {
+          "nome": "Painéis fotovoltaicos",
+          "massa": 321.018,
+          "quota": 0.25
+        },
+        {
+          "nome": "Cigarros eletrônicos",
+          "massa": 0.0,
+          "quota": 0.0
+        }
+      ]
+    },
+    "3º trimestre": {
+      "resumo": {
+        "massa": 136002.953,
+        "categorias": 15
+      },
+      "linhas": [
+        {
+          "nome": "Grandes eletrodomésticos",
+          "massa": 43478.639,
+          "quota": 31.97
+        },
+        {
+          "nome": "Pequenos eletrodomésticos",
+          "massa": 10209.453,
+          "quota": 7.51
+        },
+        {
+          "nome": "Informática e telecomunicações",
+          "massa": 10778.908,
+          "quota": 7.93
+        },
+        {
+          "nome": "Eletrônicos de consumo",
+          "massa": 6115.174,
+          "quota": 4.5
+        },
+        {
+          "nome": "Equipamentos de iluminação",
+          "massa": 1700.495,
+          "quota": 1.25
+        },
+        {
+          "nome": "Ferramentas elétricas",
+          "massa": 7572.659,
+          "quota": 5.57
+        },
+        {
+          "nome": "Brinquedos, lazer e esporte",
+          "massa": 1654.927,
+          "quota": 1.22
+        },
+        {
+          "nome": "Dispositivos médicos",
+          "massa": 11.258,
+          "quota": 0.01
+        },
+        {
+          "nome": "Monitoramento e controle",
+          "massa": 346.159,
+          "quota": 0.25
+        },
+        {
+          "nome": "Dispensadores automáticos",
+          "massa": 14.609,
+          "quota": 0.01
+        },
+        {
+          "nome": "Telas e monitores",
+          "massa": 11972.79,
+          "quota": 8.8
+        },
+        {
+          "nome": "Refrigeração com fluido refrigerante",
+          "massa": 40830.512,
+          "quota": 30.02
+        },
+        {
+          "nome": "Lâmpadas de descarga e fontes LED",
+          "massa": 848.213,
+          "quota": 0.62
+        },
+        {
+          "nome": "Painéis fotovoltaicos",
+          "massa": 469.157,
+          "quota": 0.34
+        },
+        {
+          "nome": "Cigarros eletrônicos",
+          "massa": 0.0,
+          "quota": 0.0
+        }
+      ]
+    },
+    "4º trimestre": {
+      "resumo": {
+        "massa": 124294.827,
+        "categorias": 15
+      },
+      "linhas": [
+        {
+          "nome": "Grandes eletrodomésticos",
+          "massa": 45846.62,
+          "quota": 36.89
+        },
+        {
+          "nome": "Pequenos eletrodomésticos",
+          "massa": 8222.35,
+          "quota": 6.62
+        },
+        {
+          "nome": "Informática e telecomunicações",
+          "massa": 9580.512,
+          "quota": 7.71
+        },
+        {
+          "nome": "Eletrônicos de consumo",
+          "massa": 5172.467,
+          "quota": 4.16
+        },
+        {
+          "nome": "Equipamentos de iluminação",
+          "massa": 1414.052,
+          "quota": 1.14
+        },
+        {
+          "nome": "Ferramentas elétricas",
+          "massa": 6225.033,
+          "quota": 5.01
+        },
+        {
+          "nome": "Brinquedos, lazer e esporte",
+          "massa": 1427.902,
+          "quota": 1.15
+        },
+        {
+          "nome": "Dispositivos médicos",
+          "massa": 11.093,
+          "quota": 0.01
+        },
+        {
+          "nome": "Monitoramento e controle",
+          "massa": 258.76,
+          "quota": 0.21
+        },
+        {
+          "nome": "Dispensadores automáticos",
+          "massa": 15.514,
+          "quota": 0.01
+        },
+        {
+          "nome": "Telas e monitores",
+          "massa": 11115.069,
+          "quota": 8.94
+        },
+        {
+          "nome": "Refrigeração com fluido refrigerante",
+          "massa": 33306.584,
+          "quota": 26.8
+        },
+        {
+          "nome": "Lâmpadas de descarga e fontes LED",
+          "massa": 971.885,
+          "quota": 0.78
+        },
+        {
+          "nome": "Painéis fotovoltaicos",
+          "massa": 726.986,
+          "quota": 0.58
+        },
+        {
+          "nome": "Cigarros eletrônicos",
+          "massa": 0.0,
+          "quota": 0.0
+        }
+      ]
+    },
+    "Ano completo": {
+      "resumo": {
+        "massa": 509544.841,
+        "categorias": 15
+      },
+      "linhas": [
+        {
+          "nome": "Grandes eletrodomésticos",
+          "massa": 175244.253,
+          "quota": 34.39
+        },
+        {
+          "nome": "Pequenos eletrodomésticos",
+          "massa": 36907.446,
+          "quota": 7.24
+        },
+        {
+          "nome": "Informática e telecomunicações",
+          "massa": 40010.462,
+          "quota": 7.85
+        },
+        {
+          "nome": "Eletrônicos de consumo",
+          "massa": 22488.303,
+          "quota": 4.41
+        },
+        {
+          "nome": "Equipamentos de iluminação",
+          "massa": 6244.006,
+          "quota": 1.23
+        },
+        {
+          "nome": "Ferramentas elétricas",
+          "massa": 27668.023,
+          "quota": 5.43
+        },
+        {
+          "nome": "Brinquedos, lazer e esporte",
+          "massa": 6203.001,
+          "quota": 1.22
+        },
+        {
+          "nome": "Dispositivos médicos",
+          "massa": 44.864,
+          "quota": 0.01
+        },
+        {
+          "nome": "Monitoramento e controle",
+          "massa": 1226.017,
+          "quota": 0.24
+        },
+        {
+          "nome": "Dispensadores automáticos",
+          "massa": 33.212,
+          "quota": 0.01
+        },
+        {
+          "nome": "Telas e monitores",
+          "massa": 46264.788,
+          "quota": 9.08
+        },
+        {
+          "nome": "Refrigeração com fluido refrigerante",
+          "massa": 142090.091,
+          "quota": 27.89
+        },
+        {
+          "nome": "Lâmpadas de descarga e fontes LED",
+          "massa": 3450.206,
+          "quota": 0.68
+        },
+        {
+          "nome": "Painéis fotovoltaicos",
+          "massa": 1670.169,
+          "quota": 0.33
+        },
+        {
+          "nome": "Cigarros eletrônicos",
+          "massa": 0.0,
+          "quota": 0.0
+        }
+      ]
+    }
+  },
+  "frete": {
+    "Todo o período": {
+      "resumo": {
+        "n": 96478,
+        "frete": 17.17,
+        "participacao": 14.26
+      },
+      "linhas": [
+        {
+          "nome": "AC",
+          "n": 80,
+          "frete": 39.16,
+          "participacao": 18.62
+        },
+        {
+          "nome": "AL",
+          "n": 397,
+          "frete": 34.15,
+          "participacao": 16.26
+        },
+        {
+          "nome": "AM",
+          "n": 145,
+          "frete": 27.31,
+          "participacao": 19.68
+        },
+        {
+          "nome": "AP",
+          "n": 67,
+          "frete": 31.88,
+          "participacao": 17.14
+        },
+        {
+          "nome": "BA",
+          "n": 3256,
+          "frete": 22.07,
+          "participacao": 16.5
+        },
+        {
+          "nome": "CE",
+          "n": 1279,
+          "frete": 27.69,
+          "participacao": 17.52
+        },
+        {
+          "nome": "DF",
+          "n": 2080,
+          "frete": 18.09,
+          "participacao": 14.34
+        },
+        {
+          "nome": "ES",
+          "n": 1995,
+          "frete": 18.28,
+          "participacao": 15.43
+        },
+        {
+          "nome": "GO",
+          "n": 1957,
+          "frete": 18.52,
+          "participacao": 15.37
+        },
+        {
+          "nome": "MA",
+          "n": 717,
+          "frete": 35.46,
+          "participacao": 20.83
+        },
+        {
+          "nome": "MG",
+          "n": 11354,
+          "frete": 18.19,
+          "participacao": 14.65
+        },
+        {
+          "nome": "MS",
+          "n": 701,
+          "frete": 18.62,
+          "participacao": 14.09
+        },
+        {
+          "nome": "MT",
+          "n": 886,
+          "frete": 23.28,
+          "participacao": 16.02
+        },
+        {
+          "nome": "PA",
+          "n": 946,
+          "frete": 29.0,
+          "participacao": 17.71
+        },
+        {
+          "nome": "PB",
+          "n": 517,
+          "frete": 36.43,
+          "participacao": 18.32
+        },
+        {
+          "nome": "PE",
+          "n": 1593,
+          "frete": 27.78,
+          "participacao": 18.47
+        },
+        {
+          "nome": "PI",
+          "n": 476,
+          "frete": 34.3,
+          "participacao": 19.45
+        },
+        {
+          "nome": "PR",
+          "n": 4923,
+          "frete": 17.88,
+          "participacao": 14.79
+        },
+        {
+          "nome": "RJ",
+          "n": 12350,
+          "frete": 17.98,
+          "participacao": 14.39
+        },
+        {
+          "nome": "RN",
+          "n": 474,
+          "frete": 35.02,
+          "participacao": 18.48
+        },
+        {
+          "nome": "RO",
+          "n": 243,
+          "frete": 38.52,
+          "participacao": 19.81
+        },
+        {
+          "nome": "RR",
+          "n": 41,
+          "frete": 31.02,
+          "participacao": 21.93
+        },
+        {
+          "nome": "RS",
+          "n": 5345,
+          "frete": 18.23,
+          "participacao": 15.39
+        },
+        {
+          "nome": "SC",
+          "n": 3546,
+          "frete": 18.23,
+          "participacao": 14.81
+        },
+        {
+          "nome": "SE",
+          "n": 335,
+          "frete": 31.98,
+          "participacao": 19.51
+        },
+        {
+          "nome": "SP",
+          "n": 40501,
+          "frete": 13.61,
+          "participacao": 12.17
+        },
+        {
+          "nome": "TO",
+          "n": 274,
+          "frete": 34.28,
+          "participacao": 19.34
+        }
+      ]
+    },
+    "2016": {
+      "resumo": {
+        "n": 267,
+        "frete": 17.51,
+        "participacao": 13.25
+      },
+      "linhas": [
+        {
+          "nome": "AL",
+          "n": 1,
+          "frete": 26.61,
+          "participacao": 34.74
+        },
+        {
+          "nome": "BA",
+          "n": 3,
+          "frete": 20.94,
+          "participacao": 23.72
+        },
+        {
+          "nome": "CE",
+          "n": 6,
+          "frete": 28.66,
+          "participacao": 12.5
+        },
+        {
+          "nome": "DF",
+          "n": 6,
+          "frete": 21.72,
+          "participacao": 13.03
+        },
+        {
+          "nome": "ES",
+          "n": 3,
+          "frete": 19.53,
+          "participacao": 13.31
+        },
+        {
+          "nome": "GO",
+          "n": 7,
+          "frete": 20.85,
+          "participacao": 14.36
+        },
+        {
+          "nome": "MA",
+          "n": 4,
+          "frete": 55.98,
+          "participacao": 29.49
+        },
+        {
+          "nome": "MG",
+          "n": 35,
+          "frete": 17.31,
+          "participacao": 13.42
+        },
+        {
+          "nome": "MT",
+          "n": 1,
+          "frete": 53.64,
+          "participacao": 52.88
+        },
+        {
+          "nome": "PA",
+          "n": 4,
+          "frete": 41.24,
+          "participacao": 15.24
+        },
+        {
+          "nome": "PB",
+          "n": 1,
+          "frete": 24.84,
+          "participacao": 33.24
+        },
+        {
+          "nome": "PE",
+          "n": 6,
+          "frete": 26.7,
+          "participacao": 19.06
+        },
+        {
+          "nome": "PI",
+          "n": 1,
+          "frete": 36.09,
+          "participacao": 14.67
+        },
+        {
+          "nome": "PR",
+          "n": 20,
+          "frete": 16.07,
+          "participacao": 19.21
+        },
+        {
+          "nome": "RJ",
+          "n": 40,
+          "frete": 15.86,
+          "participacao": 9.14
+        },
+        {
+          "nome": "RN",
+          "n": 4,
+          "frete": 31.48,
+          "participacao": 17.32
+        },
+        {
+          "nome": "RR",
+          "n": 1,
+          "frete": 29.32,
+          "participacao": 42.48
+        },
+        {
+          "nome": "RS",
+          "n": 17,
+          "frete": 19.36,
+          "participacao": 12.92
+        },
+        {
+          "nome": "SC",
+          "n": 9,
+          "frete": 19.19,
+          "participacao": 10.5
+        },
+        {
+          "nome": "SE",
+          "n": 3,
+          "frete": 21.99,
+          "participacao": 17.48
+        },
+        {
+          "nome": "SP",
+          "n": 95,
+          "frete": 15.11,
+          "participacao": 12.09
+        }
+      ]
+    },
+    "2017": {
+      "resumo": {
+        "n": 43428,
+        "frete": 16.6,
+        "participacao": 13.85
+      },
+      "linhas": [
+        {
+          "nome": "AC",
+          "n": 53,
+          "frete": 36.16,
+          "participacao": 17.66
+        },
+        {
+          "nome": "AL",
+          "n": 198,
+          "frete": 34.15,
+          "participacao": 14.8
+        },
+        {
+          "nome": "AM",
+          "n": 73,
+          "frete": 26.14,
+          "participacao": 18.66
+        },
+        {
+          "nome": "AP",
+          "n": 28,
+          "frete": 33.97,
+          "participacao": 17.52
+        },
+        {
+          "nome": "BA",
+          "n": 1527,
+          "frete": 19.93,
+          "participacao": 15.57
+        },
+        {
+          "nome": "CE",
+          "n": 640,
+          "frete": 27.14,
+          "participacao": 16.53
+        },
+        {
+          "nome": "DF",
+          "n": 881,
+          "frete": 17.08,
+          "participacao": 13.51
+        },
+        {
+          "nome": "ES",
+          "n": 945,
+          "frete": 17.67,
+          "participacao": 15.98
+        },
+        {
+          "nome": "GO",
+          "n": 917,
+          "frete": 17.9,
+          "participacao": 14.77
+        },
+        {
+          "nome": "MA",
+          "n": 367,
+          "frete": 34.5,
+          "participacao": 19.82
+        },
+        {
+          "nome": "MG",
+          "n": 5240,
+          "frete": 16.95,
+          "participacao": 14.18
+        },
+        {
+          "nome": "MS",
+          "n": 290,
+          "frete": 17.88,
+          "participacao": 12.05
+        },
+        {
+          "nome": "MT",
+          "n": 409,
+          "frete": 21.18,
+          "participacao": 14.37
+        },
+        {
+          "nome": "PA",
+          "n": 489,
+          "frete": 27.2,
+          "participacao": 16.97
+        },
+        {
+          "nome": "PB",
+          "n": 247,
+          "frete": 34.92,
+          "participacao": 17.55
+        },
+        {
+          "nome": "PE",
+          "n": 735,
+          "frete": 27.07,
+          "participacao": 18.08
+        },
+        {
+          "nome": "PI",
+          "n": 217,
+          "frete": 34.15,
+          "participacao": 18.76
+        },
+        {
+          "nome": "PR",
+          "n": 2192,
+          "frete": 16.51,
+          "participacao": 14.53
+        },
+        {
+          "nome": "RJ",
+          "n": 5968,
+          "frete": 17.13,
+          "participacao": 13.47
+        },
+        {
+          "nome": "RN",
+          "n": 229,
+          "frete": 34.32,
+          "participacao": 19.22
+        },
+        {
+          "nome": "RO",
+          "n": 134,
+          "frete": 35.1,
+          "participacao": 20.43
+        },
+        {
+          "nome": "RR",
+          "n": 18,
+          "frete": 28.97,
+          "participacao": 29.99
+        },
+        {
+          "nome": "RS",
+          "n": 2591,
+          "frete": 17.43,
+          "participacao": 14.67
+        },
+        {
+          "nome": "SC",
+          "n": 1653,
+          "frete": 16.79,
+          "participacao": 14.18
+        },
+        {
+          "nome": "SE",
+          "n": 186,
+          "frete": 30.07,
+          "participacao": 20.02
+        },
+        {
+          "nome": "SP",
+          "n": 17071,
+          "frete": 13.46,
+          "participacao": 12.02
+        },
+        {
+          "nome": "TO",
+          "n": 130,
+          "frete": 27.36,
+          "participacao": 16.71
+        }
+      ]
+    },
+    "2018": {
+      "resumo": {
+        "n": 52783,
+        "frete": 18.12,
+        "participacao": 14.59
+      },
+      "linhas": [
+        {
+          "nome": "AC",
+          "n": 27,
+          "frete": 44.61,
+          "participacao": 20.47
+        },
+        {
+          "nome": "AL",
+          "n": 198,
+          "frete": 32.77,
+          "participacao": 17.95
+        },
+        {
+          "nome": "AM",
+          "n": 72,
+          "frete": 30.39,
+          "participacao": 20.57
+        },
+        {
+          "nome": "AP",
+          "n": 39,
+          "frete": 27.95,
+          "participacao": 16.84
+        },
+        {
+          "nome": "BA",
+          "n": 1726,
+          "frete": 22.61,
+          "participacao": 17.28
+        },
+        {
+          "nome": "CE",
+          "n": 633,
+          "frete": 32.37,
+          "participacao": 18.59
+        },
+        {
+          "nome": "DF",
+          "n": 1193,
+          "frete": 18.56,
+          "participacao": 14.99
+        },
+        {
+          "nome": "ES",
+          "n": 1047,
+          "frete": 18.89,
+          "participacao": 15.01
+        },
+        {
+          "nome": "GO",
+          "n": 1033,
+          "frete": 19.22,
+          "participacao": 15.92
+        },
+        {
+          "nome": "MA",
+          "n": 346,
+          "frete": 36.73,
+          "participacao": 21.73
+        },
+        {
+          "nome": "MG",
+          "n": 6079,
+          "frete": 18.79,
+          "participacao": 15.04
+        },
+        {
+          "nome": "MS",
+          "n": 411,
+          "frete": 19.67,
+          "participacao": 15.74
+        },
+        {
+          "nome": "MT",
+          "n": 476,
+          "frete": 23.93,
+          "participacao": 17.57
+        },
+        {
+          "nome": "PA",
+          "n": 453,
+          "frete": 34.15,
+          "participacao": 18.5
+        },
+        {
+          "nome": "PB",
+          "n": 269,
+          "frete": 42.3,
+          "participacao": 18.91
+        },
+        {
+          "nome": "PE",
+          "n": 852,
+          "frete": 29.09,
+          "participacao": 18.81
+        },
+        {
+          "nome": "PI",
+          "n": 258,
+          "frete": 36.1,
+          "participacao": 19.96
+        },
+        {
+          "nome": "PR",
+          "n": 2711,
+          "frete": 18.44,
+          "participacao": 14.97
+        },
+        {
+          "nome": "RJ",
+          "n": 6342,
+          "frete": 18.59,
+          "participacao": 15.34
+        },
+        {
+          "nome": "RN",
+          "n": 241,
+          "frete": 38.24,
+          "participacao": 17.93
+        },
+        {
+          "nome": "RO",
+          "n": 109,
+          "frete": 44.02,
+          "participacao": 19.1
+        },
+        {
+          "nome": "RR",
+          "n": 22,
+          "frete": 45.2,
+          "participacao": 19.4
+        },
+        {
+          "nome": "RS",
+          "n": 2737,
+          "frete": 19.2,
+          "participacao": 16.07
+        },
+        {
+          "nome": "SC",
+          "n": 1884,
+          "frete": 19.28,
+          "participacao": 15.33
+        },
+        {
+          "nome": "SE",
+          "n": 146,
+          "frete": 34.58,
+          "participacao": 18.95
+        },
+        {
+          "nome": "SP",
+          "n": 23335,
+          "frete": 13.71,
+          "participacao": 12.28
+        },
+        {
+          "nome": "TO",
+          "n": 144,
+          "frete": 37.45,
+          "participacao": 21.66
+        }
+      ]
+    }
+  },
+  "cancelamentos": {
+    "Todo o período": {
+      "resumo": {
+        "n": 99441,
+        "cancelados": 625,
+        "taxa": 0.63
+      },
+      "linhas": [
+        {
+          "nome": "AC",
+          "n": 81,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "AL",
+          "n": 413,
+          "cancelados": 1,
+          "taxa": 0.24
+        },
+        {
+          "nome": "AM",
+          "n": 148,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "AP",
+          "n": 68,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "BA",
+          "n": 3380,
+          "cancelados": 16,
+          "taxa": 0.47
+        },
+        {
+          "nome": "CE",
+          "n": 1336,
+          "cancelados": 7,
+          "taxa": 0.52
+        },
+        {
+          "nome": "DF",
+          "n": 2140,
+          "cancelados": 7,
+          "taxa": 0.33
+        },
+        {
+          "nome": "ES",
+          "n": 2033,
+          "cancelados": 9,
+          "taxa": 0.44
+        },
+        {
+          "nome": "GO",
+          "n": 2020,
+          "cancelados": 13,
+          "taxa": 0.64
+        },
+        {
+          "nome": "MA",
+          "n": 747,
+          "cancelados": 4,
+          "taxa": 0.54
+        },
+        {
+          "nome": "MG",
+          "n": 11635,
+          "cancelados": 64,
+          "taxa": 0.55
+        },
+        {
+          "nome": "MS",
+          "n": 715,
+          "cancelados": 2,
+          "taxa": 0.28
+        },
+        {
+          "nome": "MT",
+          "n": 907,
+          "cancelados": 2,
+          "taxa": 0.22
+        },
+        {
+          "nome": "PA",
+          "n": 975,
+          "cancelados": 4,
+          "taxa": 0.41
+        },
+        {
+          "nome": "PB",
+          "n": 536,
+          "cancelados": 2,
+          "taxa": 0.37
+        },
+        {
+          "nome": "PE",
+          "n": 1652,
+          "cancelados": 5,
+          "taxa": 0.3
+        },
+        {
+          "nome": "PI",
+          "n": 495,
+          "cancelados": 4,
+          "taxa": 0.81
+        },
+        {
+          "nome": "PR",
+          "n": 5045,
+          "cancelados": 22,
+          "taxa": 0.44
+        },
+        {
+          "nome": "RJ",
+          "n": 12852,
+          "cancelados": 86,
+          "taxa": 0.67
+        },
+        {
+          "nome": "RN",
+          "n": 485,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "RO",
+          "n": 253,
+          "cancelados": 3,
+          "taxa": 1.19
+        },
+        {
+          "nome": "RR",
+          "n": 46,
+          "cancelados": 1,
+          "taxa": 2.17
+        },
+        {
+          "nome": "RS",
+          "n": 5466,
+          "cancelados": 25,
+          "taxa": 0.46
+        },
+        {
+          "nome": "SC",
+          "n": 3637,
+          "cancelados": 19,
+          "taxa": 0.52
+        },
+        {
+          "nome": "SE",
+          "n": 350,
+          "cancelados": 1,
+          "taxa": 0.29
+        },
+        {
+          "nome": "SP",
+          "n": 41746,
+          "cancelados": 327,
+          "taxa": 0.78
+        },
+        {
+          "nome": "TO",
+          "n": 280,
+          "cancelados": 1,
+          "taxa": 0.36
+        }
+      ]
+    },
+    "2016": {
+      "resumo": {
+        "n": 329,
+        "cancelados": 26,
+        "taxa": 7.9
+      },
+      "linhas": [
+        {
+          "nome": "AL",
+          "n": 2,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "BA",
+          "n": 4,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "CE",
+          "n": 8,
+          "cancelados": 1,
+          "taxa": 12.5
+        },
+        {
+          "nome": "DF",
+          "n": 6,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "ES",
+          "n": 4,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "GO",
+          "n": 9,
+          "cancelados": 1,
+          "taxa": 11.11
+        },
+        {
+          "nome": "MA",
+          "n": 4,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "MG",
+          "n": 40,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "MT",
+          "n": 3,
+          "cancelados": 1,
+          "taxa": 33.33
+        },
+        {
+          "nome": "PA",
+          "n": 4,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "PB",
+          "n": 1,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "PE",
+          "n": 7,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "PI",
+          "n": 1,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "PR",
+          "n": 20,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "RJ",
+          "n": 56,
+          "cancelados": 12,
+          "taxa": 21.43
+        },
+        {
+          "nome": "RN",
+          "n": 4,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "RR",
+          "n": 2,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "RS",
+          "n": 25,
+          "cancelados": 3,
+          "taxa": 12.0
+        },
+        {
+          "nome": "SC",
+          "n": 11,
+          "cancelados": 1,
+          "taxa": 9.09
+        },
+        {
+          "nome": "SE",
+          "n": 3,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "SP",
+          "n": 115,
+          "cancelados": 7,
+          "taxa": 6.09
+        }
+      ]
+    },
+    "2017": {
+      "resumo": {
+        "n": 45101,
+        "cancelados": 265,
+        "taxa": 0.59
+      },
+      "linhas": [
+        {
+          "nome": "AC",
+          "n": 54,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "AL",
+          "n": 207,
+          "cancelados": 1,
+          "taxa": 0.48
+        },
+        {
+          "nome": "AM",
+          "n": 75,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "AP",
+          "n": 29,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "BA",
+          "n": 1592,
+          "cancelados": 8,
+          "taxa": 0.5
+        },
+        {
+          "nome": "CE",
+          "n": 660,
+          "cancelados": 1,
+          "taxa": 0.15
+        },
+        {
+          "nome": "DF",
+          "n": 921,
+          "cancelados": 5,
+          "taxa": 0.54
+        },
+        {
+          "nome": "ES",
+          "n": 968,
+          "cancelados": 5,
+          "taxa": 0.52
+        },
+        {
+          "nome": "GO",
+          "n": 955,
+          "cancelados": 7,
+          "taxa": 0.73
+        },
+        {
+          "nome": "MA",
+          "n": 387,
+          "cancelados": 3,
+          "taxa": 0.78
+        },
+        {
+          "nome": "MG",
+          "n": 5414,
+          "cancelados": 28,
+          "taxa": 0.52
+        },
+        {
+          "nome": "MS",
+          "n": 301,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "MT",
+          "n": 420,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "PA",
+          "n": 504,
+          "cancelados": 2,
+          "taxa": 0.4
+        },
+        {
+          "nome": "PB",
+          "n": 260,
+          "cancelados": 1,
+          "taxa": 0.38
+        },
+        {
+          "nome": "PE",
+          "n": 772,
+          "cancelados": 4,
+          "taxa": 0.52
+        },
+        {
+          "nome": "PI",
+          "n": 226,
+          "cancelados": 1,
+          "taxa": 0.44
+        },
+        {
+          "nome": "PR",
+          "n": 2270,
+          "cancelados": 9,
+          "taxa": 0.4
+        },
+        {
+          "nome": "RJ",
+          "n": 6225,
+          "cancelados": 37,
+          "taxa": 0.59
+        },
+        {
+          "nome": "RN",
+          "n": 234,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "RO",
+          "n": 141,
+          "cancelados": 1,
+          "taxa": 0.71
+        },
+        {
+          "nome": "RR",
+          "n": 18,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "RS",
+          "n": 2661,
+          "cancelados": 9,
+          "taxa": 0.34
+        },
+        {
+          "nome": "SC",
+          "n": 1720,
+          "cancelados": 10,
+          "taxa": 0.58
+        },
+        {
+          "nome": "SE",
+          "n": 193,
+          "cancelados": 1,
+          "taxa": 0.52
+        },
+        {
+          "nome": "SP",
+          "n": 17760,
+          "cancelados": 132,
+          "taxa": 0.74
+        },
+        {
+          "nome": "TO",
+          "n": 134,
+          "cancelados": 0,
+          "taxa": 0.0
+        }
+      ]
+    },
+    "2018": {
+      "resumo": {
+        "n": 54011,
+        "cancelados": 334,
+        "taxa": 0.62
+      },
+      "linhas": [
+        {
+          "nome": "AC",
+          "n": 27,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "AL",
+          "n": 204,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "AM",
+          "n": 73,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "AP",
+          "n": 39,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "BA",
+          "n": 1784,
+          "cancelados": 8,
+          "taxa": 0.45
+        },
+        {
+          "nome": "CE",
+          "n": 668,
+          "cancelados": 5,
+          "taxa": 0.75
+        },
+        {
+          "nome": "DF",
+          "n": 1213,
+          "cancelados": 2,
+          "taxa": 0.16
+        },
+        {
+          "nome": "ES",
+          "n": 1061,
+          "cancelados": 4,
+          "taxa": 0.38
+        },
+        {
+          "nome": "GO",
+          "n": 1056,
+          "cancelados": 5,
+          "taxa": 0.47
+        },
+        {
+          "nome": "MA",
+          "n": 356,
+          "cancelados": 1,
+          "taxa": 0.28
+        },
+        {
+          "nome": "MG",
+          "n": 6181,
+          "cancelados": 36,
+          "taxa": 0.58
+        },
+        {
+          "nome": "MS",
+          "n": 414,
+          "cancelados": 2,
+          "taxa": 0.48
+        },
+        {
+          "nome": "MT",
+          "n": 484,
+          "cancelados": 1,
+          "taxa": 0.21
+        },
+        {
+          "nome": "PA",
+          "n": 467,
+          "cancelados": 2,
+          "taxa": 0.43
+        },
+        {
+          "nome": "PB",
+          "n": 275,
+          "cancelados": 1,
+          "taxa": 0.36
+        },
+        {
+          "nome": "PE",
+          "n": 873,
+          "cancelados": 1,
+          "taxa": 0.11
+        },
+        {
+          "nome": "PI",
+          "n": 268,
+          "cancelados": 3,
+          "taxa": 1.12
+        },
+        {
+          "nome": "PR",
+          "n": 2755,
+          "cancelados": 13,
+          "taxa": 0.47
+        },
+        {
+          "nome": "RJ",
+          "n": 6571,
+          "cancelados": 37,
+          "taxa": 0.56
+        },
+        {
+          "nome": "RN",
+          "n": 247,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "RO",
+          "n": 112,
+          "cancelados": 2,
+          "taxa": 1.79
+        },
+        {
+          "nome": "RR",
+          "n": 26,
+          "cancelados": 1,
+          "taxa": 3.85
+        },
+        {
+          "nome": "RS",
+          "n": 2780,
+          "cancelados": 13,
+          "taxa": 0.47
+        },
+        {
+          "nome": "SC",
+          "n": 1906,
+          "cancelados": 8,
+          "taxa": 0.42
+        },
+        {
+          "nome": "SE",
+          "n": 154,
+          "cancelados": 0,
+          "taxa": 0.0
+        },
+        {
+          "nome": "SP",
+          "n": 23871,
+          "cancelados": 188,
+          "taxa": 0.79
+        },
+        {
+          "nome": "TO",
+          "n": 146,
+          "cancelados": 1,
+          "taxa": 0.68
+        }
+      ]
+    }
+  }
+}
