@@ -30,3 +30,9 @@ Abra http://localhost:8000 no navegador.
 ## Fontes
 
 Os agregados brasileiros derivam do Brazilian E-Commerce Public Dataset by Olist e seguem a [licença CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). A análise britânica usa a publicação [Waste electrical and electronic equipment in the UK, Environment Agency](https://www.gov.uk/government/statistical-data-sets/waste-electrical-and-electronic-equipment-weee-in-the-uk). Contém informações do setor público sob a [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+## Outros estudos de logística da CodeTrius
+
+- [Prazos de entrega](https://codetrius.github.io/logistica-desempenho-entregas/) — compara pontualidade e tempo por etapa nos pedidos da Olist.
+- [Reposição de estoque](https://codetrius.github.io/logistica-reposicao-estoque/) — compara revisão semanal e reposição por saldo.
+- [Rotas de coleta](https://codetrius.github.io/logistica-rotas-de-coleta/) — compara capacidade e ordem de visita a dez ecopontos.
