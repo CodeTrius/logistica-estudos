@@ -14,6 +14,7 @@ const studies = {
 const names = {massa:"Massa coletada (t)",categorias:"Categorias",quota:"Parcela da massa",n:"Pedidos",frete:"Frete mediano",participacao:"Parcela do frete",cancelados:"Cancelados",taxa:"Taxa de cancelamento"};
 const el = id => document.getElementById(id);
 function format(key, value){
+  if (value == null || !Number.isFinite(value)) return "—";
   if(key==="frete") return value.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
   if(["quota","participacao","taxa"].includes(key)) return value.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+"%";
   return value.toLocaleString("pt-BR",{maximumFractionDigits:key==="massa"?3:0});
@@ -30,14 +31,14 @@ async function start(){
       const card=document.createElement("article"), number=document.createElement("strong");
       number.textContent=format(field,group.resumo[field]); card.append(names[field],number); el("numeros").append(card);
     }
-    const rows=[...group.linhas].sort((a,b)=>b[order]-a[order] || a.nome.localeCompare(b.nome));
+    const rows=[...group.linhas].sort((a,b)=>(b[order] ?? -Infinity) - (a[order] ?? -Infinity) || a.nome.localeCompare(b.nome));
     el("body").replaceChildren();
     for(const row of rows){
       const tr=el("body").insertRow();
       tr.insertCell().textContent=row.nome;
       for(const field of config.columns){
         const td=tr.insertCell(); td.textContent=format(field,row[field]);
-        if(field===order){td.className="bar"; td.style.setProperty("--pct",100*row[field]/(rows[0][field]||1)+"%");}
+        if(field===order){td.className="bar"; td.style.setProperty("--pct",(row[field] == null ? 0 : 100*row[field]/(rows[0][field]||1))+"%");}
       }
     }
   }
