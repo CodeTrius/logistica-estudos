@@ -9,10 +9,12 @@ import pandas as pd
 
 def summarize_orders(frame, freight):
     if freight:
-        return {"n": len(frame), "frete": round(float(frame.frete.median()), 2),
-                "participacao": round(100 * frame.frete.sum() / (frame.frete + frame.preco).sum(), 2)}
+        denominator = (frame.frete + frame.preco).sum()
+        median = frame.frete.median()
+        return {"n": len(frame), "frete": round(float(median), 2) if pd.notna(median) else None,
+                "participacao": round(100 * frame.frete.sum() / denominator, 2) if denominator > 0 else None}
     canceled = int(frame.order_status.eq("canceled").sum())
-    return {"n": len(frame), "cancelados": canceled, "taxa": round(100 * canceled / len(frame), 2)}
+    return {"n": len(frame), "cancelados": canceled, "taxa": round(100 * canceled / len(frame), 2) if len(frame) else None}
 
 
 def by_year(frame, freight):
@@ -59,7 +61,7 @@ def collection(path):
         total = float(mass.sum())
         assert abs(total - float(sheet.iloc[start + 16, 5])) < 0.01
         result[title] = {"resumo": {"massa": round(total, 3), "categorias": len(mass)},
-                         "linhas": [{"nome": name, "massa": round(value, 3), "quota": round(100 * value / total, 2)}
+                         "linhas": [{"nome": name, "massa": round(value, 3), "quota": round(100 * value / total, 2) if total > 0 else None}
                                     for name, value in zip(CATEGORIES, mass)]}
     assert abs(sum(result[k]["resumo"]["massa"] for k in list(result)[:4]) - result["Ano completo"]["resumo"]["massa"]) < 0.02
     return result
